@@ -1,0 +1,526 @@
+<div class="homePage">
+  <div class="hero">
+    <div class="heroIntro">
+      <h2>HOT & FRESH</h2>
+      <h1>CHEESE PIZZA</h1>
+      <p>Buy 3 Get 4th <span id="freePizza"> FREE</span></p>
+      <button>ORDER NOW</button>
+    </div>
+    <div class="heroImg">
+      <img src="../images/hero-img.png" />
+
+      <!-- <span>Get an extra slice of pizza on Thursdays</span> -->
+      <span>
+        <svg viewBox="0 0 500 700">
+          <path
+            id="curve"
+            fill="transparent"
+            d="m -2 31 C 69 41 181 81 190 700"
+          />
+          <text width="700">
+            <textPath xlink:href="#curve">
+              Get an extra slice of pizza on Thursdays
+            </textPath>
+          </text>
+        </svg>
+      </span>
+    </div>
+  </div>
+  <div class="bestSellers">
+    <h2>Our Best Seller Items</h2>
+    <div class="favourates">
+      <div class="favourate">
+        <img src="../images/double-burger.jpg" />
+        <div class="fav-content">
+          <h3>Double Cheese Burger</h3>
+          <p>
+            Two 100% beef patties, two slices of melted cheese, tangy pickles,
+            and our best in-house sauces, all nestled within a soft, toasted
+            seeded bun.
+          </p>
+          <button>ADD TO CART</button>
+        </div>
+      </div>
+      <div class="favourate">
+        <img src="../images/pasta.jpg" />
+        <div class="fav-content">
+          <h3>Bowl of Pasta</h3>
+          <p>
+            A perfectly cooked pasta, glistening with a vibrant sauce, topped
+            with a scattering of fragrant herbs and a generous grating of
+            Parmesan cheese.
+          </p>
+          <button>ADD TO CART</button>
+        </div>
+      </div>
+      <div class="favourate">
+        <img src="../images/pizza.jpg" />
+        <div class="fav-content">
+          <h3>Cheesy Pizza</h3>
+          <p>
+            Our signature hand-tossed crust topped with a generous layer of our
+            in-house favourate sauce and your choice of toppings with lot of
+            cheese.
+          </p>
+          <button>ADD TO CART</button>
+        </div>
+      </div>
+      <div class="favourate">
+        <img src="../images/milkshake-choc.jpg" />
+        <div class="fav-content">
+          <h3>Chocomania</h3>
+          <p>
+            Our rich and creamy chocolate milkshake, made with real ice cream
+            and a generous swirl of chocolate syrup, topped with fresh cream.
+          </p>
+          <button>ADD TO CART</button>
+        </div>
+      </div>
+      <div class="favourate">
+        <img src="../images/cake.jpg" />
+        <div class="fav-content">
+          <h3>Berries Cheesecake</h3>
+          <p>
+            A slice of our signature cheesecake, featuring a velvety smooth
+            cream cheese filling and a perfectly baked crust, topped with fresh
+            berries.
+          </p>
+          <button>ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="order">
+    <div class="orderType">
+      <div class="delivery">
+        <img src="../images/pizza-delivery.png" />
+        <div>
+          <h3>FREE</h3>
+          <h2>FAST DELIVERY</h2>
+          <p>Call <span>000 222 2222</span></p>
+        </div>
+      </div>
+      <div class="clickAndCollect">
+        <h3>EXCLUSIVELY</h3>
+        <h2>CLICK & COLLECT</h2>
+        <img src="../images/click 'n collect red.PNG" />
+      </div>
+    </div>
+  </div>
+  <div class="specials">
+    <div class="specialCards">
+      <div class="mondaySpecial">
+        <h3>Burger Monday</h3>
+
+        <p id="mondayDescription">
+          Get 2 burgers<br />
+          & soda
+        </p>
+        <p id="price">ONLY <span>R120</span></p>
+        <img src="../images/burger-special.png" />
+      </div>
+      <div class="tuesdaySpecial">
+        <h3>Pasta Tuesday</h3>
+        <p>All Pasta</p>
+        <p id="discount">50% OFF</p>
+        <img src="../images/pasta-300.png" />
+      </div>
+      <div class="wednesdaySpecial">
+        <h3>Pizza Wednesday</h3>
+        <div class="ownPizza">
+          <img src="../images/own-pizza.png" />
+          <div class="makeYourOwnPizza">
+            <p>Make your own pizza:</p>
+            <ul>
+              <li>Select Bread</li>
+              <li>Choose Base</li>
+              <li>Add Toppings</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End of Home Page -->
+<div class="menuPage">
+  <h1 id="menuTitle">Menus:</h1>
+  <div class="pizzaMenu">
+    <div class="pizzas">
+      <div class="pizza-slice"></div>
+
+      <h1>Pizza Menu</h1>
+      <div class="toppings">
+        <span class="pepperoni pepperoni_1"></span>
+        <span class="pepperoni pepperoni_2"></span>
+        <span class="pepperoni pepperoni_3"></span>
+        <span class="pepperoni pepperoni_4"></span>
+        <span class="pepperoni pepperoni_5"></span>
+        <span class="pepperoni pepperoni_6"></span>
+        <span class="pepperoni pepperoni_7"></span>
+        <span class="pepperoni pepperoni_8"></span>
+        <span class="pepperoni pepperoni_9"></span>
+        <span class="pepperoni pepperoni_10"></span>
+        <span class="pepperoni pepperoni_11"></span>
+        <span class="pepperoni pepperoni_12"></span>
+
+        <span class="mushrooms mushroom_1"></span>
+        <span class="mushrooms mushroom_2"></span>
+        <span class="mushrooms mushroom_3"></span>
+        <span class="mushrooms mushroom_4"></span>
+        <span class="mushrooms mushroom_5"></span>
+        <span class="mushrooms mushroom_6"></span>
+        <span class="mushrooms mushroom_7"></span>
+        <span class="mushrooms mushroom_8"></span>
+        <span class="mushrooms mushroom_9"></span>
+        <span class="mushrooms mushroom_10"></span>
+
+        <span class="olives"></span>
+        <span class="olives olive_2"></span>
+        <span class="olives olive_3"></span>
+        <span class="olives olive_4"></span>
+        <span class="olives olive_5"></span>
+        <span class="olives olive_6"></span>
+        <span class="olives olive_7"></span>
+        <span class="olives olive_8"></span>
+        <span class="olives olive_9"></span>
+        <span class="olives olive_10"></span>
+      </div>
+    </div>
+    <div id="frontpage"></div>
+    <div id="page"></div>
+    <div>
+      <ul>
+        <li>Margherita....R75 <span>Napoletana and mozzarella</span></li>
+        <li>
+          Classic Cheese...R80
+          <span>Three-cheese blend with a zesty red sauce</span>
+        </li>
+        <li>
+          Ranch....R90
+          <span>Topped with chicken, bacon, tomatoes and mushrooms</span>
+        </li>
+        <li>BBQ Pizza....R95 <span>Choice of steak, chicken or ham</span></li>
+        <li>
+          Pepperoni
+          <span>Topped with tomato sauce, mozzarella and pepperoni</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="pastaMenu">
+    <!--  -->
+    <div class="pastaDetails">
+      <h3>Pasta Menu:</h3>
+      <p>
+        Carbonara....R130
+        <span class="pasta-details"
+          >Bacon with shallots in a parmesan cream sauce over your prefered
+          pasta</span
+        >
+      </p>
+      <p>
+        Classic Bolognese....R125
+        <span class="pasta-details"
+          >Rich and Savory meat sauce with tomatoes, onions, carrots and
+          aromatic herbs</span
+        >
+      </p>
+      <p>
+        Fettuccine Alfredo....R145
+        <span class="pasta-details"
+          >Fettucine tossed with tender roast chicken in a rich cream
+          sauce</span
+        >
+      </p>
+      <p>
+        Seafood Pasta....R165
+        <span class="pasta-details"
+          >A mix of shrimps, mussels and calamari with a spicy arrabbiata
+          sauce</span
+        >
+      </p>
+      <p>
+        Penne Ragu....R175
+        <span class="pasta-details"
+          >Oxtail & beef short rib ragu, mushrooms, napoletana, basil pesto, red
+          wine and lot of parmesan</span
+        >
+      </p>
+    </div>
+    <div class="pastaBowl">
+      <div class="fork"></div>
+    </div>
+  </div>
+  <div class="burgerMenu">
+    <h3>Burgers Menu:</h3>
+    <div class="burger">
+      <div class="bun top">
+        <ul>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </div>
+      <div class="BurgerPrices">
+        <ul>
+          <li>
+            Classic Burger....R80
+            <span class="burger-details"
+              >Our not-so-basic burger topped with lettuce, tomato, red onion
+              and gherkins</span
+            >
+          </li>
+          <li>
+            Chicken Club Burger....R95
+            <span class="burger-details"
+              >Grilled boneless chicken breast, bacon, red onion, tomato and
+              cheese</span
+            >
+          </li>
+          <li>
+            Beef Burger....R105
+            <span class="burger-details"
+              >Fresh ground beef, topped with provolone cheese, caramelized
+              onions and tomato on a home-baked roll</span
+            >
+          </li>
+          <li>
+            Chilli Cheese Burger....R99
+            <span class="burger-details"
+              >Fresh ground beef, red chilli, melted cheddar</span
+            >
+          </li>
+          <li>
+            Double Burger....R125
+            <span class="burger-details"
+              >Double patty with baconaise, lashings of crispy bacon, cheese,
+              red onion and our signature sauce</span
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="lettuce-fill">
+        <ul>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </div>
+      <div class="tomato-fill">
+        <span class="tomato tomato_1"></span>
+        <span class="tomato tomato_2"></span>
+      </div>
+      <div class="cheese-fill"></div>
+      <div class="burger-fill">
+        <ul>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </div>
+      <div class="bun bottom"></div>
+    </div>
+  </div>
+  <div class="beverages">
+    <h3>Beverages Menu:</h3>
+    <div class="tall-glass">
+      <div class="scoops">
+        <div class="scoop scoop_1"></div>
+        <div class="scoop scoop_2"></div>
+        <div class="scoop scoop_3"></div>
+      </div>
+      <div class="sprinkles">
+        <span class="sprinkle red red_1"></span>
+        <span class="sprinkle red red_2"></span>
+        <span class="sprinkle red red_3"></span>
+        <span class="sprinkle red red_4"></span>
+        <span class="sprinkle red red_5"></span>
+        <span class="sprinkle green green_1"></span>
+        <span class="sprinkle green green_2"></span>
+        <span class="sprinkle green green_3"></span>
+        <span class="sprinkle green green_4"></span>
+        <span class="sprinkle green green_5"></span>
+        <span class="sprinkle blue blue_1"></span>
+        <span class="sprinkle blue blue_2"></span>
+        <span class="sprinkle blue blue_3"></span>
+        <span class="sprinkle blue blue_4"></span>
+        <span class="sprinkle blue blue_5"></span>
+        <span class="sprinkle paleviolet paleviolet_1"></span>
+        <span class="sprinkle paleviolet paleviolet_2"></span>
+        <span class="sprinkle paleviolet paleviolet_3"></span>
+        <span class="sprinkle paleviolet paleviolet_4"></span>
+        <span class="sprinkle paleviolet paleviolet_5"></span>
+      </div>
+
+      <div class="straw"></div>
+      <div class="glass">
+        <div class="glass-body">
+          <h4>Milkshakes</h4>
+          <ul id="milkshake">
+            <li>Deluxe Shake....R55</li>
+            <li>Chocomania....R55</li>
+            <li>Bubblegum....R40</li>
+            <li>Strawberry....R40</li>
+            <li>Vanilla....R40</li>
+          </ul>
+        </div>
+        <div class="glass-bottom"></div>
+      </div>
+    </div>
+    <div class="hot-drinks">
+      <div class="cup">
+        <div class="cup-body">
+          <ul id="caffe">
+            <li>Tea....R25</li>
+            <li>Hot Chocolate....R35</li>
+            <li>Cappuccino....R33</li>
+            <li>Espresso....R27</li>
+            <li>Americano....R30</li>
+            <li>Cafe Latte....R35</li>
+          </ul>
+        </div>
+        <div class="cup-handle"></div>
+      </div>
+      <div class="saucer"></div>
+    </div>
+    <div class="juices">
+      <div class="juice-glass">
+        <ul id="juiceMenu">
+          <li>Ice Tea....34</li>
+          <li>Homemade Lemonade....35</li>
+          <li>Water still|sparkling....25</li>
+          <li>Iced-Coffee....35</li>
+          <li>Fruit juice....35</li>
+        </ul>
+      </div>
+      <div class="juice-straw"></div>
+      <div class="juiceInGlass"></div>
+    </div>
+    <div class="soft-drinks">
+      <div class="can-top"></div>
+      <div class="can">
+        <div class="softDrinksDetails">
+          <h4>Soft Drinks</h4>
+          <ul>
+            <li>Cordial & Mixers....32</li>
+            <li>Sodas....29</li>
+            <li>Energy Drinks....25</li>
+            <li>Rock Shandy.....45</li>
+            <li>Gingerbeer....33</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="alcoholic">
+      <div class="wine-glass">
+        <div class="wine-details"><h3>Ask Instore</h3></div>
+        <div class="wine"></div>
+      </div>
+      <div class="glass-leg"></div>
+    </div>
+    <div class="drinks-buttons">
+      <label for="milkshakes" class="milkshakes">
+        <input type="radio" name="bevs" id="milkshakes" checked />
+        <span>Milkshake</span>
+      </label>
+      <label for="softDrinks" class="softDrinks">
+        <input type="radio" name="bevs" id="softDrinks" />
+        <span>Soft Drinks</span>
+      </label>
+      <label for="juice" class="juice">
+        <input type="radio" name="bevs" id="juice" />
+        <span>Juices</span>
+      </label>
+      <label for="hot-drink" class="hot-drink">
+        <input type="radio" name="bevs" id="hot-drink" />
+        <span>Hot Drinks</span>
+      </label>
+      <label for="alcohol" class="alcohol">
+        <input type="radio" name="bevs" id="alcohol" />
+        <span>Alcoholic</span>
+      </label>
+    </div>
+  </div>
+  <div class="deserts">
+    <h3>Deserts:</h3>
+    <div class="cake-slice">
+      <div class="toppings">
+        <div class="cherry"></div>
+        <div class="cake-sprinkle"></div>
+      </div>
+      <ul>
+        <li>Cake Slices....R75</li>
+        <li>Cupcakes....R35</li>
+        <li>Cheesecakes....R65</li>
+        <li>Ice Creams....R20</li>
+        <li>Pastries....R40</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- End of Menu Page -->
+<div class="aboutUs">
+  <div class="ourStory">
+    <h1>Our Story</h1>
+    <p>
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Porro
+      accusantium quam voluptatibus ipsa, eius culpa possimus ullam modi cumque
+      libero consectetur corrupti incidunt vitae. Unde hic facere aperiam!
+      Corrupti, eveniet?
+    </p>
+    <div class="openingHours">
+      <h2>OPENING HOURS</h2>
+      <section>
+        <h4>Monday:</h4>
+        <span>10:00 - 22:30</span>
+      </section>
+      <section>
+        <h4>Tuesday to Thursday:</h4>
+        <span>09:00 - 22:30</span>
+      </section>
+      <section>
+        <h4>Friday to Saturday:</h4>
+        <span>09:00 - 23:30</span>
+      </section>
+      <section>
+        <h4>Sunday:</h4>
+        <span>09:00 - 21:00</span>
+      </section>
+    </div>
+  </div>
+  <div class="review">
+    <h2>SHARE YOUR EXPERIENCE</h2>
+    <input
+      type="text"
+      placeholder="FULL NAME"
+      name="userName"
+      id="fullName"
+      autocomplete="off"
+    />
+    <input type="email" id="userEmail" name="userEmail" placeholder="EMAIL" />
+    <textarea
+      id="reviewMessage"
+      name="reviewMessage"
+      rows="5"
+      cols="50"
+      placeholder="Type your message here..."
+    ></textarea>
+    <button>Submit</button>
+  </div>
+</div>
